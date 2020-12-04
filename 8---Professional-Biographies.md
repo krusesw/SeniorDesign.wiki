@@ -91,7 +91,7 @@ Current Ideas:
 * Create a game in which the enemies learn to beat player habits / winning strategy over time
 
 # Jack Osterman
----
+
 # Professional Biography
 
 ## Contact Information
@@ -113,7 +113,7 @@ Current Ideas:
 ## Project Sought
 I'm open to any senior design project that gives me an opportunity to learn a new area of development. My work experience has allowed me to interact with many different systems, but mostly within the Android world, so it would be interesting to learn how to work with a web or desktop application.
 
-# Professional Biography 
+# Nathan M. Jonas 
 
 ## Contact Information
 
