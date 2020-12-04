@@ -128,13 +128,13 @@ Tasks to complete:
 ## Meeting Two:
 Tasks to complete:
 
-1. Research reinforcement based learning
-2. Make new designs for reinforcement based learning
+1. Research reinforcement based learning\
+2. Make new designs for reinforcement based learning\
 3. Create finalized documentation for project semester 1
 
 ## Meeting Three:
 Tasks to complete:
 
-1, Remake presentation slides with updated information
-2. Refilm presentation
+1, Remake presentation slides with updated information\
+2. Refilm presentation\
 3. Send all information to professor to be graded
