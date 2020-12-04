@@ -1,8 +1,8 @@
 # Time Justifications
 
-# Spencer Kruse | Semester 1 Time Spent:
+## Spencer Kruse | Semester 1 Time Spent:
 
-## September
+### September
 I spent about 7 hours on this project in September.
 
 #### Tasks Completed:
@@ -10,7 +10,7 @@ I spent about 7 hours on this project in September.
 2. Install and set up unreal project
 3. Install and set up unity project
 
-## October
+### October
 I spent about 10 hours on this project in October.
 
 #### Tasks Completed:
@@ -19,7 +19,7 @@ I spent about 10 hours on this project in October.
 4. Unreal marketplace tutorial
 5. Unreal level editor tutorial
 
-## November
+### November
 I spent about 30 hours on this project in November.
 
 #### Tasks Completed:
@@ -40,7 +40,7 @@ I spent about 30 hours on this project in November.
 11. Updated outdated documentation
 
 
-## December
+### December
 I spent about 6 hours on this project in December.
 
 #### Tasks Completed:
@@ -52,7 +52,7 @@ I spent about 6 hours on this project in December.
 2. Implement reinforcement based learning from player data
 
 
-# Nathan Jonas -- Senior Design 1 -- Semester Research and Progress
+## Nathan Jonas -- Senior Design 1 -- Semester Research and Progress
 
 ### Unreal Engine (15)
 * Read through Unreal Engine documentation and initialized a beginner project
@@ -89,34 +89,27 @@ I spent about 6 hours on this project in December.
 * Meetings with team
 
 ## Craig
-August and September
+### August and September
 
-Creating project abstract and meeting with group members to brainstorm
+* Creating project abstract and meeting with group members to brainstorm
+* Setting up unreal and creating projects
+* 10 hrs
 
-Setting up unreal and creating projects
+### October
 
-10 hrs
+* Created and recorder our presentation and added to my unreal project to explore mechanics
+* 6 hrs
 
-October
+### November
 
-Created and recorder our presentation and added to my unreal project to explore mechanics
+* Meetings with group members to discuss specifics of ai
+* Researched backpropagation, and reinforced learning in unreal
+* Adding environmental assets to our game
+* 27 hrs
 
-6 hrs
+### December
 
-November
-
-Meetings with group members to discuss specifics of ai
-
-Researched backpropagation, and reinforced learning in unreal
-
-Adding environmental assets to our game
-
-27 hrs
-
-December
-
-Met with our advisor to finalize this semesters work and added more assets to the game
-
-4 hrs
+* Met with our advisor to finalize this semesters work and added more assets to the game
+* 4 hrs
 
 
