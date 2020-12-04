@@ -113,3 +113,28 @@ I spent about 6 hours on this project in December.
 * 4 hrs
 
 
+# Meeting Notes
+
+## Meeting One:
+Tasks to complete:
+1. Put powerpoint in github
+2. Rewrite project description to include:
+* Goal
+* Motivation
+* How we plan to implement back propogation
+* Metrocs
+3. Create architecture diagram of the project
+
+## Meeting Two:
+Tasks to complete:
+
+1. Research reinforcement based learning
+2. Make new designs for reinforcement based learning
+3. Create finalized documentation for project semester 1
+
+## Meeting Three:
+Tasks to complete:
+
+1, Remake presentation slides with updated information
+2. Refilm presentation
+3. Send all information to professor to be graded
