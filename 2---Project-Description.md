@@ -1,4 +1,5 @@
-## Project Description
+# Project Description
+
 For our Senior Project, we will be creating a single player game that utilizes Artificial Intelligence to create a more immersive and challenging experience for the player. The game will be a 3D First Person Shooter, meaning the combat system will revolve around the player controlling a character from the first-person point of view. The combat will consist of the player and the artificial intelligence using projectiles to fire at one another, and each time a projectile hits someone it reduces their health bar by a fixed amount until one reaches 0, meaning the victor is the one remaining with health left. The arena will be a small walled in area with a few obstacles that both characters can use to hide behind. The players can move in the X and Y direction but will not be able to jump. We will be using Unreal Engine to create this game. 
 
 ## Project Motivations
