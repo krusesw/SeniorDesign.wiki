@@ -92,7 +92,7 @@ Current Ideas:
 
 # Jack Osterman
 
-# Professional Biography
+## Professional Biography
 
 ## Contact Information
 - Phone: (513)-703-8849
