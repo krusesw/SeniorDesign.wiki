@@ -138,3 +138,45 @@ Tasks to complete:
 1, Remake presentation slides with updated information\
 2. Refilm presentation\
 3. Send all information to professor to be graded
+
+# Documentation Reviewed
+
+## Unreal
+
+#### AI Integration
+https://www.unrealengine.com/marketplace/en-US/product/hierarchical-task-network-planning \
+https://jewlscholar.mtsu.edu/bitstream/handle/mtsu/5247/BOYD%20%28Reece%29%20Final%20Thesis.pdf?sequence=1&isAllowed=y
+
+#### Engine Tools
+https://docs.unrealengine.com/en-US/Gameplay/Framework/index.html
+
+#### Source Control
+https://docs.unrealengine.com/en-US/Engine/Basics/SourceControl/index.html
+
+
+## AI Research
+
+#### Back Propogation
+http://neuralnetworksanddeeplearning.com/chap2.html \
+https://medium.com/datathings/neural-networks-and-backpropagation-explained-in-a-simple-way-f540a3611f5e
+
+#### Reinforcement Learning
+https://neptune.ai/blog/best-reinforcement-learning-tutorials-examples-projects-and-courses \
+https://www.guru99.com/reinforcement-learning-tutorial.html \
+https://www.analyticsvidhya.com/blog/2017/01/introduction-to-reinforcement-learning-implementation/ \
+https://medium.com/ai%C2%B3-theory-practice-business/reinforcement-learning-part-1-a-brief-introduction-a53a849771cf \
+https://simoninithomas.github.io/deep-rl-course/
+
+#### Other
+https://www.youtube.com/channel/UC0e3QhIYukixgh5VVpKHH9Q
+
+# Related Repositories
+
+## Game Development Files
+> Need to request access to this to avoid people taking our project and selling it
+> Request access by emailing Krusesw@mail.uc.edu with reason for access
+https://github.com/krusesw/GameFiles
+
+## Clustering algorithm Parallelization
+> May be useful to use same techniques for this project's CUDA code
+https://github.com/krusesw/ParallelFinal
