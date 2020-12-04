@@ -18,4 +18,4 @@ These are informal tasks we have set to describe how the game will function.
 
 
 # Design Diagrams
-![Link to Design Diagrams PDF](https://github.com/krusesw/SeniorDesign/blob/master/3%20-%20User%20Stories%20and%20Design%20Diagrams/Designs%20D0%20D1%20D2%20D3%20D4.pdf)
+[Link to Design Diagrams PDF](https://github.com/krusesw/SeniorDesign/blob/master/3%20-%20User%20Stories%20and%20Design%20Diagrams/Designs%20D0%20D1%20D2%20D3%20D4.pdf)
