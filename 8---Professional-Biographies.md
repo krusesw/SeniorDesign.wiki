@@ -87,8 +87,8 @@ Current Ideas:
 * Create a faster method to sort large bodies of data, potentially using a large amount of resources
 * Create a game in which the enemies learn to beat player habits / winning strategy over time
 
- \
- \
+&nbsp;
+&nbsp;
 
 # Nathan M. Jonas 
 
@@ -123,8 +123,6 @@ I am very open to projects when it comes to Senior Design. My experience ranges 
 &nbsp;
 &nbsp;
 
- \
- \
 
 # Craig Gorney
 
