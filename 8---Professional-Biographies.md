@@ -76,9 +76,6 @@ JavaScript / TypeScript | Desktop app development | Maintaining documentation|
 Ruby | Web development | Presenting products |
 VHDL | Database management | Teamwork |
 
- \
-\
-
 ## Project Sought
 Seeking a project with one or more of the following qualities:
 * Involves large amount of computing power for parallel processing
@@ -90,6 +87,8 @@ Current Ideas:
 * Create a faster method to sort large bodies of data, potentially using a large amount of resources
 * Create a game in which the enemies learn to beat player habits / winning strategy over time
 
+ \
+ \
 
 # Nathan M. Jonas 
 
@@ -123,6 +122,9 @@ I am very open to projects when it comes to Senior Design. My experience ranges 
 
 &nbsp;
 &nbsp;
+
+ \
+ \
 
 # Craig Gorney
 
