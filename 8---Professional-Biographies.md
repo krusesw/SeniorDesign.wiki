@@ -76,9 +76,8 @@ JavaScript / TypeScript | Desktop app development | Maintaining documentation|
 Ruby | Web development | Presenting products |
 VHDL | Database management | Teamwork |
 
- 
-&nbsp;
-&nbsp;
+ \
+\
 
 ## Project Sought
 Seeking a project with one or more of the following qualities:
