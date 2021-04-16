@@ -1,1 +1,1 @@
-#Expo Poster
+![Expo Poster](https://github.com/krusesw/SeniorDesign/blob/master/VGAI%20Poster.png)
