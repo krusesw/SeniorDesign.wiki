@@ -1,5 +1,7 @@
 # Spencer Kruse 
 
+## Fall Semester - Start of Project
+
 Individual Capstone Assessment 
 
 Our team’s project will involve incorporating artificial intelligence into video games. We plan to create a system or feature using AI that would make gameplay more enjoyable and optimized. Example ideas include: automatic balancing of in game systems, AI controlled enemies that learn from player patterns over time, and AI generated levels to keep games small but infinite. From an academic standpoint, this project will be intensive in many areas. We will need to write maximum efficiency code and use an intensive amount of computing resources to train the AI. The project may end up graphically intensive as well. This will require knowledge of cloud computing, linear algebra, data analysis, and artificial intelligence training, as well as the chosen game engine (unity or unreal).  
@@ -12,7 +14,15 @@ In order to progress smoothly, we will have to start by implementing skeleton sy
 
 I am motivated to work on this project because I have always enjoyed video games from a young age, and it is my dream to work in the field. I also have an interest in AI, and believe it holds the keys to our future. This project is a perfect combination of the reasons I like computer science and my hobbies. Our end goal should be to deliver a project that enhances a single aspect of video gaming with the use of artificial intelligence. I do not feel as if we need to create perfect systems, as the nature of artificial intelligence does not breed perfection quickly. I think the project will be completed when it has a considerably impressive accuracy for correctness (depending on the situation the AI is determining) and is entertaining to play with, or against. 
 
+## Spring Semester - End of Project
+
+My main contribution to the project was to build the AI controlled character.  This included: creating the in-game actions it can take, researching and prototyping the generation of action states using reinforcement learning, and defining a valid behavior tree based on action generation and sensory information. Some other specific notable contributions I made were: reinforcement learning aim algorithm, game flow controls, player character adjustments, beta map, and tons of fixes to my team members contributions. Outside of the project, I coordinated meetings with our advisor, and documented our project for the assignments. My skills in CS related math played heavily in the creation of our game, as 3D game engines require your math to be optimal and efficient to work properly. My specific skills in languages/design did not as we created our project in Unreal blueprints, which is different from traditional programming and design.  
+
+All of my contributions were written in Unreal blueprints, which is a language that allows for direct manipulation of elements inside Unreal Engine 4. (the game engine we used) I learned the language from scratch thanks to the documentation from Epic Games (creators of Unreal Engine) and several very inciteful YouTube lectures. The RL aim algorithm is created with the MindMaker Plugin for UE4, in which I had to reverse engineer a sample “Cart Pole” task to figure out how we could create a RL algorithm for an FPS game. At first using UE4 was incredibly frustrating, as it is not a beginner friendly tool to develop games in. I failed time and time again on almost everything I created for our game, but after persisting and learning over the course of a year, I am very confident in my ability to work in games. 
+
 # Nathan Jonas
+
+## Fall Semester - Start of Project
 
 #### Senior Design Introduction
 
@@ -47,6 +57,8 @@ I have wanted to dive into the AI realm for quite some time. I am currently taki
 We are currently planning to use the unreal engine to develop a new game from scratch. We will then be able to incorporate AI into this game that will learn the players habits and (end goal) defeat the player. Our current ideas for AI controlled aspects include enemies, balancing, and level generation. Creating player designs and the game layout will be interesting, and I hope to add some creativity along that process.
 
 # Craig Gorney 
+
+## Fall Semester - Start of Project
 
 Capstone Assessment
 
