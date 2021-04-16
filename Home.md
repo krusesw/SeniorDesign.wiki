@@ -1,5 +1,6 @@
 # VGAI
-We will combine our passions for gaming and artificial intelligence to create an interesting and entertaining experience. We plan to use unreal engine to develop a new game from scratch, incorporating AI in our game. This game will consist of a single player versus a AI controlled fighter that learns over time. From this game we will be able to determine feasibility of including artificially intelligent systems in gaming.
+VGAI is a project aiming to bring reinforcement learning artificial intelligence to video games in order to create unique experiences on replay. Using Unreal Engine 4, we created a demonstration game titled "House in the Hill", where the player fights against an AI that has its aiming or movement tied 
+to reinforcement learning algorithms. Learn the enemy patterns and adapt, before it learns yours.
 
 ## Table of Contents
 [Team and Project Abstract](https://github.com/krusesw/SeniorDesign/wiki/1---Team-and-Project-Abstract)\
@@ -16,14 +17,17 @@ We will combine our passions for gaming and artificial intelligence to create an
 ## Members
 Nathan Jonas\
 Spencer Kruse\
-Jack Osterman\
 Craig Gorney\
 **Advisor:** Ali Minai
 
 ## Description
-Arena FPS video game in which the player faces off against an AI opponent.
+Arena FPS video game in which the player faces off against an AI opponent controlled by reinforcement learning algorithms.
 
-## Installation && Usage
-Under Construction\
-Please visit https://github.com/krusesw/GameFiles to see game alpha content
->Email Krusesw@mail.uc.edu to request access
+## Downloads
+https://drive.google.com/file/d/1BX4JfNwz033ljsRm3scTP8VCZjiZBn8r/view?usp=sharing
+
+## Installation and Usage
+1. Download and unzip the folder from Downloads
+2. Run .exe at VGAI Update\WindowsNoEditor\BlueprintRefactor.exe
+3. When popups occur for MindMaker and Unreal Engine 4, click allow\
+Enjoy!
