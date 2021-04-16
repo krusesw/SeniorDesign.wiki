@@ -3,16 +3,15 @@ VGAI is a project aiming to bring reinforcement learning artificial intelligence
 to reinforcement learning algorithms. Learn the enemy patterns and adapt, before it learns yours.
 
 ## Table of Contents
-[Team and Project Abstract](https://github.com/krusesw/SeniorDesign/wiki/1---Team-and-Project-Abstract)\
-[Project Description](https://github.com/krusesw/SeniorDesign/wiki/2---Project-Description)\
-[User Stories and Design Diagrams](https://github.com/krusesw/SeniorDesign/wiki/3---User-Stories-and-Design-Diagrams)\
-[Project Tasks, Timeline, and Effort Matrix](https://github.com/krusesw/SeniorDesign/wiki/4---Project-Tasks-and-Timeline)\
-[ABET Concerns Essay](https://github.com/krusesw/SeniorDesign/wiki/5---ABET-Concerns)\
-[PPT Presentations](https://github.com/krusesw/SeniorDesign/wiki/6---Powerpoint-Presentations)\
-[Self-Assessment Essays](https://github.com/krusesw/SeniorDesign/wiki/7---Self-Assessment-Essays)\
-[Professional Biographies](https://github.com/krusesw/SeniorDesign/wiki/8---Professional-Biographies)\
-[Budget](https://github.com/krusesw/SeniorDesign/wiki/9---Budget)\
-[Appendix](https://github.com/krusesw/SeniorDesign/wiki/10-Appendix)
+[1 Project-Description](https://github.com/krusesw/SeniorDesign/wiki/1---Project-Description)\
+[2 User Interface Specification](https://github.com/krusesw/SeniorDesign/wiki/2---User-Interface-Specification)\
+[3 Test Plan and Results](https://github.com/krusesw/SeniorDesign/wiki/3---Test-Plan-and-Results)\
+[4 User Manual](https://github.com/krusesw/SeniorDesign/wiki/4-User-Manual)\
+[5 PowerPoint Presentation and Presentation Video Links](https://github.com/krusesw/SeniorDesign/wiki/5-PowerPoint-Presentation-and-Presentation-Video-Links)\
+[6 Expo Poster](https://github.com/krusesw/SeniorDesign/wiki/6-Expo-Poster)\
+[7 Self Assessment Essays](https://github.com/krusesw/SeniorDesign/wiki/7---Self-Assessment-Essays)\
+[8  Summary of Hours and Justification](https://github.com/krusesw/SeniorDesign/wiki/8%E2%80%AF-Summary-of-Hours-and-Justification)\
+[9 Summary of Expenses](https://github.com/krusesw/SeniorDesign/wiki/9---Summary-of-Expenses)
 
 ## Members
 Nathan Jonas\
