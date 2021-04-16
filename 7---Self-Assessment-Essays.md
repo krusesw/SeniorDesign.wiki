@@ -56,6 +56,8 @@ I have wanted to dive into the AI realm for quite some time. I am currently taki
 
 We are currently planning to use the unreal engine to develop a new game from scratch. We will then be able to incorporate AI into this game that will learn the players habits and (end goal) defeat the player. Our current ideas for AI controlled aspects include enemies, balancing, and level generation. Creating player designs and the game layout will be interesting, and I hope to add some creativity along that process.
 
+## Spring Semester - End of Project
+
 # Craig Gorney 
 
 ## Fall Semester - Start of Project
@@ -70,4 +72,6 @@ So far, I have co-op&#39;d with two different companies. The first of which was 
 
 The motivation for this project is mostly driven by my passion for video games. I went into computer science as my major because I enjoyed video games and I thought it would be a useful first step in the right direction. It&#39;s also something I have spent a lot of time developing skills to be good at a wide array of games. I&#39;m also passionate about the direction that Artificial Intelligence is taking. It&#39;s fascinating in my eyes to create something and watch it grow to accomplish near human tasks. So it only makes sense that combining these two. I am extremely excited to see what we produce.
 
-For our project, We will be using Unreal Engine to design our basic game. Unreal engine is a wonderful tool for doing this because first and foremost it is open source and has an immense amount of support and community behind it. Another reason its great is because we can design our own C++ code and inject it into the npc&#39;s for creating and motivating decisions. It also supports environment queries which we can use to get a feel of the in-game environment and use that to motivate decisions. Among these it also supports decision trees which I think is a beginner friendly approach to designing AI for enemies. Overall I Unreal engine is a great starting block for beginning to design out AI and I am excited to see what we create
+For our project, We will be using Unreal Engine to design our basic game. Unreal engine is a wonderful tool for doing this because first and foremost it is open source and has an immense amount of support and community behind it. Another reason its great is because we can design our own C++ code and inject it into the npc&#39;s for creating and motivating decisions. It also supports environment queries which we can use to get a feel of the in-game environment and use that to motivate decisions. Among these it also supports decision trees which I think is a beginner friendly approach to designing AI for enemies. Overall I Unreal engine is a great starting block for beginning to design out AI and I am excited to see what we create.
+
+## Spring Semester - End of Project
