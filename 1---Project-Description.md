@@ -5,25 +5,17 @@
 VGAI is a project aiming to bring reinforcement learning artificial intelligence to video games in order to create unique experiences on replay. Using Unreal Engine 4, we created a demonstration game titled "House in the Hill", where the player fights against an AI that has its aiming or movement tied 
 to reinforcement learning algorithms. Learn the enemy patterns and adapt, before it learns yours.
 
-# Project Description
+## General Description of Gameplay
+For our Senior Project, we created a single player game demo titled "The House in the Hill" that utilizes Artificial Intelligence to create a more immersive and challenging experience for the player. We used Unreal Engine to create this game. The game is a 3D First Person Shooter, meaning the combat system revolves around the player controlling a character from the first-person point of view. 
 
-For our Senior Project, we will be creating a single player game that utilizes Artificial Intelligence to create a more immersive and challenging experience for the player. The game will be a 3D First Person Shooter, meaning the combat system will revolve around the player controlling a character from the first-person point of view. The combat will consist of the player and the artificial intelligence using projectiles to fire at one another, and each time a projectile hits someone it reduces their health bar by a fixed amount until one reaches 0, meaning the victor is the one remaining with health left. The arena will be a small walled in area with a few obstacles that both characters can use to hide behind. The players can move in the X and Y direction but will not be able to jump. We will be using Unreal Engine to create this game. 
+The combat consists of the player character and the artificial intelligence character using projectiles to fire at one another. Each time a projectile hits a character it reduces that characters health bar by a fixed amount until one of the characters has no health left, meaning the victor is the character remaining with health left. Once the AI character is defeated, a new one spawns in and the player characters health is reset. If the player character is defeated, it's game over.
+
+The arena is set in an abandoned "spooky" mansion surrounded by an unsalable mountain range. There are walls, trees, and other obstacles the characters can use to take cover or hide to gain a tactical advantage. The characters can move in the X and Y direction but are not be able to jump, they can however move on the Z axis either up stairs or down stairs/ledges. 
 
 ## Project Motivations
-Our motivation behind using artificial intelligence is that it will allow us to create an immersive and challenging experience for the player. The AI will be able to learn from the player in order to adapt and create a more in depth and personalized experience. We will be using a feed forward back propagation neural network. This means that the AI will receive certain parameters as inputs for its decision making, and it will go through “neurons” that will apply weights to these input values in until it produces a certain acceptable output.
+Our motivation behind using artificial intelligence is that it allowed us to create an immersive and challenging experience for the player. The AI will learn the player's gameplay patterns in order to adapt to it and create a more in depth and personalized experience. To do this we used reinforcement learning AI. This means that the AI receives "rewards" based on the success of it's in game actions, and based on the level of rewards received each round determines the best actions for the future rounds.
 
-## Back Propagation Neural Network
-We have 3 algorithms determining the movement of our AI, one will determine lateral movement and one will determine angular movement, such as which way the AI is facing. The final will determine whether to attack or not.
-* The inputs of our lateral movement AI is going to consist of an (x, y) coordinate of the player, an (x, y) coordinate of the AI, and from this we can calculate the distance between the two which acts as another parameter
-* The outputs of our algorithm will be a magnitude to move in the X direction, and magnitude to move in the Y direction
-* The inputs of our angular movement will be angle the AI is facing from the positive X axis. So a value of 30 means that it is currently facing 30 degrees to the right of the X axis. A value of -30 means it is currently facing 30 degrees to the left. All axis’s are relative to the center of the AI character. And a last value is a Boolean of whether the player is within a certain threshold to the center of the AI’s view
-* The outputs will be a value to either rotate left at a fixed speed, or rotate right at a fixed speed.
-* Lastly we want to determine whether the AI should attack. Inputs for this being AI health, player health, and whether the player is in the AI’s frame or not, which can be given from the previous algorithm. 
-* Outputs will be whether to attack or not.
-* At first we had planned on using the health of the player as a parameter but ultimately that would only needlessly complicate the algorithm and in the long run the goals of our AI are the same no matter the health of the player
-Ideally these will be the only algorithms we will need. It’s possible to have it combined into one but that raises complications due to the vast array of values that our parameters can be.
-
-## Reinforcement Learning (RL)
+## Reinforcement Learning (RL) Algorithms
 
 **This will be used over back propogation if time permits**
 
@@ -63,9 +55,9 @@ We will use assessment to find which actions minimize loss and increase agent be
 #### Rewards
 The reward function describes agent behavior. Our rewards will be defined by how easily our agent will defeat a player. Using movement and combat data, the rewards will be ever-changing from user data. The rewards can then be considered continuous and differentiable. 
 
-## Success Metrics
+## Project Success Metrics
 For the project to be considered a success, the AI to be successful in defeating the player
 
-#### AI success
 The way we will determine success of our algorithm is that for every x games the player plays, then the Algorithm won a percentage equal to:\
 ![equation](http://www.sciweavers.org/tex2img.php?eq=%5Cfrac%7B60%7D%7B1%2Be%5E%7B-0.1%28x-50%29%7D%7D%20&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0)
+
