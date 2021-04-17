@@ -3,7 +3,7 @@ VGAI is a project aiming to bring reinforcement learning artificial intelligence
 to reinforcement learning algorithms. Learn the enemy patterns and adapt, before it learns yours.
 
 ## Table of Contents
-[1 Project-Description](https://github.com/krusesw/SeniorDesign/wiki/1---Project-Description)\
+[1 Project Description](https://github.com/krusesw/SeniorDesign/wiki/1---Project-Description)\
 [2 User Interface Specification](https://github.com/krusesw/SeniorDesign/wiki/2---User-Interface-Specification)\
 [3 Test Plan and Results](https://github.com/krusesw/SeniorDesign/wiki/3---Test-Plan-and-Results)\
 [4 User Manual](https://github.com/krusesw/SeniorDesign/wiki/4-User-Manual)\
