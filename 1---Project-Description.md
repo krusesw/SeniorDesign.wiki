@@ -23,6 +23,18 @@ We created two RL algorithms for our project using the MindMaker plugin for UE4:
 
 ### RL Aiming and Fire
 
+The reinforcement learning aiming and fire works as follows:
+
+* The AI character observes the player with its sight sense, triggering the RL aiming and fire algorithm to choose an action and start training
+* The RL algorithm observes the distance to the player, and the players last 5 options for dodges (moving left, moving right, or not moving).
+* The RL algorithm then picks an action based on these observations and prior rewards for actions chosen in similar observation scenarios. Actions that can be chosen are 5 different types of shot placements. (designed to be able to hit the player anywhere between his/her full movement radius)
+* After firing the projectile and observing the hit/miss, the RL algorithm may gain a reward.
+> Reward is gained in full if the AI character hits the player
+> Reward is gained in half if the AI character has a near miss of hitting the player
+> No reward is gained for missing the player
+
+
+### RL Combat Movement
 
 
 ## Project Success Metrics
