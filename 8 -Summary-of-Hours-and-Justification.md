@@ -125,11 +125,23 @@ I spent about 60 hours on this project in March.
 11. Helped with creation of project poster
 12. Helped with creation of project videos and updates to presentation
 13. Peer reviewed others projects
-14. Created final submissions for the project at 
+14. Created final submissions for the project at https://github.com/krusesw/VGAI-Submission/wiki
+15. Implemented gameplay loop, round counters, and respawn mechanic for AI character
+16. AI now has footstep and gunfire noises as well
+17. Fixed memory leak caused by player HUD chargebar
+18. Refactored much of project to blueprints
+19. Projectiles no longer delete eachother on contact
+20. Player fire rate nerfed to equal AI fire rate
 
 #### Tasks Planned:
 1. None at the end of March, thought the project was completed.
 
+### April
+I spent about 6 hours on this project in January.
+
+#### Tasks Completed:
+1. Completed self assessment essay
+2. Worked on and completed final project submission
 
 ## Nathan Jonas -- Senior Design 1 -- Semester Research and Progress
 
@@ -151,21 +163,6 @@ I spent about 60 hours on this project in March.
 * Create and record presentation (2)
 * Meet with classmates and professor to discuss project requirements and expectations (3)
 
-## Jack Osterman
-
-### Unreal Engine (15)
-* Work through UE4 beginner projects
-* UE4 documentation
-* Explore modeling capabilities/conventions for working w/ UE4
-
-### Blender Tutorials (15)
-* Research modeling
-* Using blender models with UE4
-
-### Acaedemic Progress (15)
-* Assignments
-* Presentation
-* Meetings with team
 
 ## Craig
 ### August and September
