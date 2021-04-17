@@ -52,6 +52,85 @@ I spent about 6 hours on this project in December.
 2. Implement reinforcement based learning from player data
 
 
+## Spencer Kruse | Semester 2 Time Spent:
+
+### December
+I spent about 4 hours on this project in the second half of December.
+
+#### Tasks Completed:
+1. Updated behavior tree to abort tasks on sight change
+2. Attempts to slow down the check-back function
+3. Small fixes to beta map
+
+#### Tasks Planned:
+1. Smooth transitions between AI states (strafe, seek, cover, disengage)
+2. Implement reinforcement based learning for aiming and fire
+3. Clean up AI character bugs
+
+### January
+I spent about 10 hours on this project in January.
+
+#### Tasks Completed:
+1. Merged Craig and Nathans mapping progress into singular branch
+2. Fixed AI movement to always project to navmesh
+3. Fixed AI movement bugs on new map
+4. Helped with assignment 1, test plan
+5. Created AI health system
+6. Started work on AI firing
+
+#### Tasks Planned:
+1. Implement reinforcement based learning for aiming and fire
+2. Continue to clean up AI character bugs as the appear
+3. Player health system
+4. Player HUD
+5. AI hearing sense
+
+
+### February
+I spent about 30 hours on this project in December.
+
+#### Tasks Completed:
+1. Fixed versioning error
+2. Helped with assignment 2, user docs
+3. Helped with assignment 1, presentation slidedeck
+4. AI firing now works properly with options for predictive, non-predictive, and manual angle firing
+5. Player footstep sounds now implemented
+6. AI hearing now implemented, hears player footsteps and gunfire
+7. AI decision tree now reflects both senses
+8. Reinforcement learning example "Cartpole" task imported in our project
+9. Reinforcement learning aiming alpha created, with custom functions for actions, observations, and rewards
+10. Player health system
+
+#### Tasks Planned:
+1. Improvements to RLAim
+2. Bug fixes on AI behavior tree
+3. Tie RLAim to a behavior tree task
+4. Implement player HUD
+5. Bug fixes for wall collision
+
+### March
+I spent about 60 hours on this project in March.
+
+#### Tasks Completed:
+1. Updated RLAim 3 times, each made the algorithm more efficient
+2. Added spawning options for RLAim to be able to toggle between learning algorithms pregame
+3. Fixed wall collision bug
+4. Updated behavior tree to clean up most bugs and oddities, smoothed transitions between AI states
+5. Added RLAim influenced behavior tree task to get an appropriate rate of fire and gameflow
+6. AI now investigates near noises in behavior tree
+7. Checkback function slowed to be realistic, no longer freezes
+8. Helped Nathan with his understanding of Mindmaker and his implementation of RLMovement
+9. Helped Craig with his menu's and tying them into the game logic
+10. Player HUD with health and chargebar implemented
+11. Helped with creation of project poster
+12. Helped with creation of project videos and updates to presentation
+13. Peer reviewed others projects
+14. Created final submissions for the project at 
+
+#### Tasks Planned:
+1. None at the end of March, thought the project was completed.
+
+
 ## Nathan Jonas -- Senior Design 1 -- Semester Research and Progress
 
 ### Unreal Engine (15)
