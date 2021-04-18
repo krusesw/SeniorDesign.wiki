@@ -13,7 +13,7 @@ Ad Hoc testing refers to a more random approach to testing, and this testing is 
 
 ## 2. Test Case Descriptions
 
-1. AI Control Test 1
+#### 1. AI Control Test 1
 2. This test will ensure that the pawn will not enter a combat related state when there is not a
 combat situation.
 3. This test will be done by ensuring that the AI does not enter any of the combat states using the
@@ -34,7 +34,7 @@ combat state.
 11. Current Results: The AI is being controlled by blackboard, so test is nullified until reinforcement
 learning program is linked.
 
-1. AI Control Test 2
+#### 1. AI Control Test 2
 2. This test will ensure that the pawn will enter a combat related state when there is a combat
 situation.
 3. This test will be done by ensuring that the AI enters any of the combat states using the debug
@@ -53,10 +53,9 @@ recognition of player. (follow, shoot, strafe, approach)
 9. Integration Test
 10. Expected Results: The AI controlled pawn will sense the player and enters a combat state until it
 either loses track of the player or the player dies.
-11. Current Results: The AI is being controlled by blackboard, so test is nullified until reinforcement
+11. Current Results: The AI is being controlled by blackboard, so test is nullified until reinforcement learning program is linked.
 
-learning program is linked.
-1. AI Growth Test 1
+#### 1. AI Growth Test 1
 2. This test will ensure that the AI controlled pawn will find the player character using the noncombat states as well as search the map in an intelligent manner.
 3. This test will be done by spawning the player in a random point on the map, and waiting for the
 AI to come find and kill the player. The time results from spawn to player death averaged every
@@ -72,10 +71,9 @@ rounds.
 9. Integration Test
 10. Expected Results: The AI controlled pawn will find the player on average faster each 5-round
 cycle before reaching a plateau average.
-11. Current Results: The AI is being controlled by blackboard, so test is nullified until reinforcement
+11. Current Results: The AI is being controlled by blackboard, so test is nullified until reinforcement learning program is linked.
 
-learning program is linked.
-1. AI Growth Test 2
+#### 1. AI Growth Test 2
 2. This test will ensure that the AI controlled pawn will learn to use the cover and strafe states
 more upon hearing enemy fire.
 3. This test will be done by spawning the player behind the enemy vision and using an editor only
@@ -93,7 +91,7 @@ average each 5-round cycle.
 11. Current Results: The AI is being controlled by blackboard, so test is nullified until reinforcement
 learning program is linked.
 
-1. AI Growth Test 3
+#### 1. AI Growth Test 3
 2. This test will ensure that the AI controlled pawn will learn to effectively aim over the course of
 the game.
 3. This test will be done by placing the player at a random choice of 9 locations laid out in a grid.
