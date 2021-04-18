@@ -28,7 +28,7 @@ The rounds go infinitely high.
 ![](https://github.com/krusesw/SeniorDesign/blob/master/13%20-%20User%20Documentation%20Game%20Manual/Manual%20Pages/ControlDiagram.png)
 
 ### Controls 
-The following section contains details on how to control the in-game player character.\
+The following section contains details on how to control the in-game player character.<br>
 The actions listed can be done in parallel. For example: holding W and A will move the character forwards and to the right at the same time.
 P: Enter the in-game pause menu. 
 
