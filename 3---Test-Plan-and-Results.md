@@ -11,9 +11,9 @@ The test plan we have created aims to cover all possible outcomes for the three 
 
 Ad Hoc testing refers to a more random approach to testing, and this testing is done throughout development with limited structure. As each work item is developed, we have decided to make sure the functionality of the work item is as expected and consistent with our planning. This decreases the functional tests required after development. During our planning of work items, we utilize “clean room and tree testing” where we plan out a work item and describe a suitable set of rules and limitations for development. These rules can be described as instructions for development that will guide us when we are stuck or pondering about what is next. Finally, we will use functional and integration testing for interactions with and between game components. These tests can be seen below and are to be fulfilled by the end of development.
 
-## 2. Test Case Descriptions
+## 2. Test Case Descriptions (All Successful)
 
-#### <span style="color:blue">1. AI Control Test 1</span>
+#### 1. AI Control Test 1
 2. This test will ensure that the pawn will not enter a combat related state when there is not a
 combat situation.
 3. This test will be done by ensuring that the AI does not enter any of the combat states using the
