@@ -1,7 +1,7 @@
 # VGAI “The House in the Hill” User Manual 
 
 ### Description 
-VGAI is a project that seeks to use reinforcement learning to enhance the gameplay of a first-person shooter video game. /
+VGAI is a project that seeks to use reinforcement learning to enhance the gameplay of a first-person shooter video game.\
 The project consists of a first-person shooter demo with an enemy character controlled by a reinforcement learning artificial intelligence.
 <br>
 <br>
