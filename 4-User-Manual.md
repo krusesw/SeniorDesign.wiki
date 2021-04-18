@@ -45,3 +45,36 @@ Move Mouse: Moves in game first person camera. Changes the direction the player 
 
 Left Mouse Button: Fire weapon / Selects options on menu screens.
 <br>
+
+### Game Menus
+
+Upon entering the game, the player will be presented with the following menu screen. This section details the game menus and sub-menus available to the player. 
+
+![](https://github.com/krusesw/SeniorDesign/blob/master/13%20-%20User%20Documentation%20Game%20Manual/Manual%20Pages/gamescreen.png)
+
+#### Main Menu:
+
+Play: Starts game. 
+
+Options: Takes player to Options sub-menu. 
+
+Quit Game: Ends the game processes and closes the program. 
+
+Controls: Opens the controls diagram as shown in the section above. 
+
+#### Options Sub-Menu: 
+
+Aim Bot: Toggles the game to use the reinforcement learning aim and fire algorithm instead of the currently used RL algorithm. 
+
+Movement Bot: Toggles the game to use the reinforcement learning movement algorithm instead of the currently used RL algorithm. 
+
+Return: Returns user to the main menu. 
+
+Controls: Opens the controls diagram as shown in the section above. 
+
+#### Pause Menu (available by pressing “P” in game): 
+
+Resume: Resumes gameplay from where the player paused. 
+
+Quit Game: Ends the game processes and closes the program. 
+
