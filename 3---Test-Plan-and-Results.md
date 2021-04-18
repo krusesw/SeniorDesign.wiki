@@ -109,7 +109,7 @@ game until reaching a plateau.
 11. Current Results: The AI is being controlled by blackboard, so test is nullified until reinforcement
 learning program is linked.
 
-1. Map Control Test 1
+#### 1. Map Control Test 1
 2. This test will ensure that the map is a stable gameplay environment.
 3. This test will be done by manually searching for physics bugs involving the launchers, and
 anything else that gives speedups to ensure the player cannot clip through objects. This test also
@@ -123,11 +123,9 @@ camera to check for navmesh errors.
 8. Functional
 9. Unit Test
 10. Expected Results: The level will be reworked until this test returns no results.
-11. Current Results: One physics bug exists. Shooting a projectile downwards while on the launcher
+11. Current Results: One physics bug exists. Shooting a projectile downwards while on the launcher causes the player to halt momentum as the projectile has physics and the engine considers the player to have hit a solid object.
 
-causes the player to halt momentum as the projectile has physics and the engine considers the
-player to have hit a solid object.
-1. Map Control Test 2
+#### 1. Map Control Test 2
 2. This test will ensure that there are no dark areas to give the AI and advantage over the player
 inside the house.
 3. This test is done by moving around inside the house at the center of the map and making sure
@@ -142,7 +140,7 @@ you can see all obstacles and entities in the house
 decision about their movement
 11. Current Results: Some lighting is a little low and will need to be enhanced
 
-1. Map Control Test 3
+#### 1. Map Control Test 3
 2. This test will verify the landscape boundaries for user movement in x and y directions.
 3. This test is accomplished by walking around the expected landscape boundaries and preventing
 the user from moving into unexpected terrain. The landscape is large; however, a small portion
@@ -158,7 +156,7 @@ success.
 10. Expected Results: Empty list of boundary bugs.
 11. Current Results: Empty list of boundary bugs.
 
-1. Map Control Test 4
+#### 1. Map Control Test 4
 2. This test will verify the landscape boundaries for user movement in the z direction.
 3. This test is accomplished by walking and jumping simultaneously around the expected landscape
 boundaries and preventing the user from moving into unexpected terrain.
@@ -173,7 +171,7 @@ success.
 10. Expected Results: Empty list of boundary bugs.
 11. Current Results: One boundary bug involving slope near negative positive axis boundary.
 
-1. Map Control Test 5
+#### 1. Map Control Test 5
 2. This test will verify the building boundaries for user movement in the x and y direction.
 3. This test is accomplished by walking around each room (and objects within each room) in the
 building and preventing the user from moving in unexpected ways.
@@ -189,7 +187,7 @@ success.
 10. Expected Results: Empty list of boundary bugs.
 11. Current Results: Empty list of boundary bugs.
 
-1. Map Control Test 6
+#### 1. Map Control Test 6
 2. This test will verify the building boundaries for user movement in the z direction.
 3. This test is accomplished by walking and jumping simultaneously around each room (and objects
 within each room) in the building and preventing the user from moving in unexpected ways.
@@ -205,7 +203,7 @@ success.
 10. Expected Results: Empty list of boundary bugs.
 11. Current Results: Empty list of boundary bugs.
 
-1. Map Control Test 7
+#### 1. Map Control Test 7
 2. This test will ensure that each of the walls and floors in the house have the correct collision
 meshes.
 3. This will be accomplished by having the tester fire into each of the walls and floors to make sure
