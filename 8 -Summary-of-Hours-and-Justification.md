@@ -145,24 +145,55 @@ I spent about 6 hours on this project in April.
 
 ## Nathan Jonas -- Senior Design 1 -- Semester Research and Progress
 
-### Unreal Engine (15)
+### Fall Semester
+
+#### Unreal Engine (15)
 * Read through Unreal Engine documentation and initialized a beginner project
 * Discovered MaRLEnE
-- A powerful reinforcement learning libarary that is supported by Tensorflow
+- A powerful reinforcement learning library that is supported by Tensorflow
 - https://github.com/ducandu/MaRLEnE
 - Walked through a few of their given examples to build expectations for our project requirements
 
-### Reinforcement Learning (15)
+#### Reinforcement Learning (15)
 * Researched RL by reading over 5 academic papers on the subject
 * Walked through hypothetical RL instances to prepare my mind for in-game decision making
 * Youtube: RL and Q learning with UE4
-* Reserch Unreal's Deepmind
+* Research Unreal's Deepmind
 
-### Acaedemic Progress (15)
+#### Academic Progress (15)
 * Completed all class assignments (10)
 * Create and record presentation (2)
 * Meet with classmates and professor to discuss project requirements and expectations (3)
 
+### Spring Semester
+
+#### Unreal Engine & Reinforcement Learning (50 hours)
+- Explore Craig and Spencer's Initial Updates
+- Build the project landscape beneath and around Craig's "House in the Hills"
+	- Elevation (Custom Heightmap), Texturing, Scaling, Painting, Defining Borders, 
+- Investigate MindMaker plugin and attempt to set it up
+- Exploring MindMaker's limited documentation
+- Reading, Understanding Spencer's AI setup to properly implement Reinforcement Learning
+- Implement Reinforcement Learning for AI offensive movement using Mindmaker (socket.io)
+- Fix boundary bugs to keep player contained
+- Found and fixed other miscellaneous bugs within the project
+
+#### Academic Progress (25 Hours)
+- Assignment #1: Test Plan Documentation- DUE Jan 26
+- Assignment #2: User Documentation - DUE Feb 9
+- Assignment #3: PPT Documentation - DUE Feb23
+- Assignment #4: Expo Poster Draft 1 - Due March 2
+- Assignment #5: Peer-reviews, Poster, and Video Links  Due March 26
+- Explored Tech Expo
+- Assignment #6 - Final Self Assessments Due 4/13
+- Assignment #7 - Final Reports Due 4/20
+- Assignment #8 - Final Advisor Assessments - Due 4/21 
+
+#### Miscellaneous (~15 hours)
+- Discussion with teammates
+- Discussion with project adviser
+- Peer review other projects
+- Video game testing
 
 ## Craig
 ### August and September
