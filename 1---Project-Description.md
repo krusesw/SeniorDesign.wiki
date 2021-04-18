@@ -34,6 +34,14 @@ The reinforcement learning aiming and fire works as follows:
 
 ### RL Combat Movement
 
+The reinforcement learning combat movement works as follows:
+
+* The AI character observes the fluctuating distance comparison of the player and nearest cover point, triggering the RL movement algorithm to choose an action and begin training
+* The RL algorithm makes observations of the distance to nearest cover point and distance to the player
+* After making observations, the RL algorithm increases rewards based on varying distances from AI to the player
+* The RL algorithm will then choose an action based on the most recent observation numbers, prior reward levels for previous actions. The possible actions include strafing (moving side-to-side), finding nearest cover point, and approaching the player
+* To focus this RL algorithm on 'offensive' movement towards the player, full rewards are given when the distance between player and AI is between 1250 and 1750. Half rewards are given when the distance is between 1000 to 1250 or 1750 to 2000. No rewards are given on values outside of this range. 
+* To make this RL algorithm more greedy (for a better gaming experience), the observation space is cut down to two numbers with possible values of 0 to 4. 0 to 4 is used instead of the thousands of distance possibilities. 
 
 ## Project Success Metrics
 For the project to be considered a success, the AI to be successful in defeating the player
