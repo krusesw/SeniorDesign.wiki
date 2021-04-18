@@ -84,7 +84,7 @@ The user interface contains two meters. One for health and one for weapon charge
 #### Health Meter 
  * ![](https://github.com/krusesw/SeniorDesign/blob/master/13%20-%20User%20Documentation%20Game%20Manual/Manual%20Pages/Healthbar.JPG)
  * The health meter appears in the bottom left-hand side of the screen.  
- * It displays a bar with five segments, representing the player’s five hitpoints.  
+ * It displays a bar with five segments, representing the player’s five health-points.  
  * Each time the player is hit with a projectile, their health will drop by 1 segment. 
  * When this meter reaches 0, the player loses the game. 
  * The health meter resets to full at the start of each round. 
@@ -97,4 +97,9 @@ The user interface contains two meters. One for health and one for weapon charge
  * Once the meter is filled, the players weapon is ready to fire.  
  * Once the player fires the weapon the meter will empty, and the weapon cannot be fired until the meter is full again.
 <br>
+
+### Objectives
+This game focuses on defeating an enemy that will learn through reinforcement-based learning.  Defeat is defined as landing five total shots on the enemy. If you win, you will continue to infinite rounds until you are defeated. The reinforcement-based learning allows the enemy to accumulate knowledge over time. Therefore, each round becomes more challenging.  
+
+Your objective is to survive as many rounds as you can.
 <br>
