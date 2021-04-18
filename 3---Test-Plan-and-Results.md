@@ -13,7 +13,7 @@ Ad Hoc testing refers to a more random approach to testing, and this testing is 
 
 ## 2. Test Case Descriptions
 
-#### 1. AI Control Test 1
+#### <span style="color:blue">1. AI Control Test 1</span>
 2. This test will ensure that the pawn will not enter a combat related state when there is not a
 combat situation.
 3. This test will be done by ensuring that the AI does not enter any of the combat states using the
