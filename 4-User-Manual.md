@@ -91,6 +91,7 @@ The user interface contains two meters. One for health and one for weapon charge
  <br>
  
  #### Weapon Charge Meter 
+ * ![](https://github.com/krusesw/SeniorDesign/blob/master/13%20-%20User%20Documentation%20Game%20Manual/Manual%20Pages/chargebar.JPG)
  * The weapon charge meter appears in the bottom righthand side of the screen.  
  * It displays a single bar that fills over the course of two seconds.   
  * Once the meter is filled, the players weapon is ready to fire.  
