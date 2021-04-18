@@ -132,3 +132,50 @@ Your objective is to survive as many rounds as you can.
 * The manor contains two floors (view map floor pages for additional details). 
 
 * The surrounding mountains are unscalable. 
+
+### Simplified Game Map 
+
+![](https://github.com/krusesw/SeniorDesign/blob/master/13%20-%20User%20Documentation%20Game%20Manual/Manual%20Pages/floor1.png)
+
+* Floor 1 and surrounding woodlands 
+
+![](https://github.com/krusesw/SeniorDesign/blob/master/13%20-%20User%20Documentation%20Game%20Manual/Manual%20Pages/floor%202.png)
+
+* Floor 2 
+
+* Taking a boost panel will send you over the courtyard and into the other room. 
+
+### Strategy/Tips 
+
+The AI controlled enemy player is designed to learn player habits and adapt to overcome your gameplay style. Using the same strategy every round will in term cause the enemy AI to become better against that strategy. To achieve higher rounds, it is recommended to adapt your play habits against what the AI may have learned.
+
+* The following are good beginning tips: 
+* Try not to stay in one area of the map for too many rounds. 
+* Try not to dodge projectiles the same way every time. 
+* Try to switch between aggressive (finding enemy and destroying) and defensive (waiting for enemy to find you) playstyles every few rounds. 
+
+### FAQ
+
+* How do I report a bug or crash?
+> Use our issues page on this github. Please write as many details as you can and if possible provide duplication steps.
+
+* Do other players gameplay choices influence my AI?
+> No. Each user starts with a base version of the AI, and it is reset every game.
+
+* Are my gameplay recorded inputs sold or used for other reasons outside of the game?
+> No, the recorded inputs are for us to keep track of how our project is preforming as well as continue to train your AI.
+
+* Can I upload recordings of the game once released?
+> Yes, feel free to upload any content about the game.
+
+* Can I modify how the game works?
+> Currently no, but email Krusesw@mail.uc.edu and I will consider adding you as a contributor so you may access the internal game files.
+
+* Do I need to have Epic Games Launcher to play your game?
+> No, the executable is standalone from any launcher.
+
+* How did you implement reinforcement learning in UE4?
+> Using the mindmaker plugin.
+
+* I have a question not answered or covered by the manual.
+> Email Krusesw@mail.uc.edu, I will try to respond within 2 days and update the user documentation.
