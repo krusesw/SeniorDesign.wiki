@@ -87,7 +87,7 @@ I spent about 10 hours on this project in January.
 
 
 ### February
-I spent about 30 hours on this project in December.
+I spent about 30 hours on this project in February.
 
 #### Tasks Completed:
 1. Fixed versioning error
@@ -137,7 +137,7 @@ I spent about 60 hours on this project in March.
 1. None at the end of March, thought the project was completed.
 
 ### April
-I spent about 6 hours on this project in January.
+I spent about 6 hours on this project in April.
 
 #### Tasks Completed:
 1. Completed self assessment essay
