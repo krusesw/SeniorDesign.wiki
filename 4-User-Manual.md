@@ -15,7 +15,6 @@ The project consists of a first-person shooter demo with an enemy character cont
 * When popups occur for MindMaker and Unreal Engine 4, click allow. 
 
 3. A title screen and game menu will appear with an option to begin playing. 
-<br>
 
 ### Gameplay 
 
