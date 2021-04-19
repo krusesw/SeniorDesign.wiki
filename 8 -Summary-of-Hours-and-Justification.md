@@ -1,5 +1,8 @@
 # Time Justifications
 
+## Spencer Kruse | Total Hours
+163 Hours Spent
+
 ## Spencer Kruse | Semester 1 Time Spent:
 
 ### September
