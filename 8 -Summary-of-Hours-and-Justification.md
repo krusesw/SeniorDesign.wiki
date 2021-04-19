@@ -219,6 +219,25 @@ I spent about 6 hours on this project in April.
 * Met with our advisor to finalize this semesters work and added more assets to the game
 * 4 hrs
 
+### January
+
+* Started working on the finalized map, this consisted of completely redoing geometry and replacing and upgrading assets
+* 20 hours
+
+### Febuary
+
+* Finalized the map and added missing hitboxes as well as foliage, lighting, and textures
+* Began working on menus and UI
+* 15 hours
+
+### March
+
+* Finalized UI design and adding the individual frames
+* began working on usage and finalized usage flow
+* 5 hours
+
+* Finalized the map
+
 
 # Meeting Notes
 
