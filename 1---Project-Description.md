@@ -49,3 +49,7 @@ For the project to be considered a success, the AI to be successful in defeating
 The way we will determine success of our algorithm is that for every x games the player plays, then the Algorithm won a percentage equal to:\
 ![equation](http://www.sciweavers.org/tex2img.php?eq=%5Cfrac%7B60%7D%7B1%2Be%5E%7B-0.1%28x-50%29%7D%7D%20&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0)
 
+Results
+
+We were actually presently surprised with our results with the AI winning, on average 52 percent of the first games played. In the end it well exceeded our predicted number of games won
+
