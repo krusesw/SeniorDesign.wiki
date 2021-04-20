@@ -31,8 +31,7 @@ approach)
 9. Integration Test
 10. Expected Results: The AI controlled pawn will not sense the player and therefore never enters a
 combat state.
-11. Current Results: The AI is being controlled by blackboard, so test is nullified until reinforcement
-learning program is linked.
+11. Current Results: The AI controlled pawn never enters a combat state.
 
 #### 1. AI Control Test 2
 2. This test will ensure that the pawn will enter a combat related state when there is a combat
@@ -53,7 +52,8 @@ recognition of player. (follow, shoot, strafe, approach)
 9. Integration Test
 10. Expected Results: The AI controlled pawn will sense the player and enters a combat state until it
 either loses track of the player or the player dies.
-11. Current Results: The AI is being controlled by blackboard, so test is nullified until reinforcement learning program is linked.
+11. Current Results: The AI controlled pawn senses the player and enters a combat state until it
+either loses track of the player or the player dies.
 
 #### 1. AI Growth Test 1
 2. This test will ensure that the AI controlled pawn will find the player character using the noncombat states as well as search the map in an intelligent manner.
@@ -71,7 +71,7 @@ rounds.
 9. Integration Test
 10. Expected Results: The AI controlled pawn will find the player on average faster each 5-round
 cycle before reaching a plateau average.
-11. Current Results: The AI is being controlled by blackboard, so test is nullified until reinforcement learning program is linked.
+11. Current Results: The AI controlled pawn finds the player faster on average as rounds go up and plateaus around round 20.
 
 #### 1. AI Growth Test 2
 2. This test will ensure that the AI controlled pawn will learn to use the cover and strafe states
@@ -88,8 +88,7 @@ blueprints enabled.
 9. Integration Test
 10. Expected Results: The AI controlled pawn will use the strafe or cover states more often on
 average each 5-round cycle.
-11. Current Results: The AI is being controlled by blackboard, so test is nullified until reinforcement
-learning program is linked.
+11. Current Results: The AI controlled pawn uses strafe and cover more than approach when using AI movement algorithm.
 
 #### 1. AI Growth Test 3
 2. This test will ensure that the AI controlled pawn will learn to effectively aim over the course of
@@ -106,8 +105,7 @@ rounds.
 9. Integration Test
 10. Expected Results: The AI controlled pawn will need less shots on average over the course of the
 game until reaching a plateau.
-11. Current Results: The AI is being controlled by blackboard, so test is nullified until reinforcement
-learning program is linked.
+11. Current Results: The AI controlled pawn hits more of its shots as rounds go up as long as player keeps dodge pattern.
 
 #### 1. Map Control Test 1
 2. This test will ensure that the map is a stable gameplay environment.
@@ -138,7 +136,7 @@ you can see all obstacles and entities in the house
 9. Unit Test
 10. Expected Results: Player can see the walls and objects clearly in order to make an informed
 decision about their movement
-11. Current Results: Some lighting is a little low and will need to be enhanced
+11. Current Results: Some lighting is a little low and will need to be enhanced.
 
 #### 1. Map Control Test 3
 2. This test will verify the landscape boundaries for user movement in x and y directions.
@@ -169,7 +167,7 @@ success.
 8. Functional
 9. Unit Test
 10. Expected Results: Empty list of boundary bugs.
-11. Current Results: One boundary bug involving slope near negative positive axis boundary.
+11. Current Results: Empty list of boundary bugs.
 
 #### 1. Map Control Test 5
 2. This test will verify the building boundaries for user movement in the x and y direction.
@@ -209,11 +207,11 @@ meshes.
 3. This will be accomplished by having the tester fire into each of the walls and floors to make sure
 no projectiles can pass through a wall or floor
 4. Inputs: Basic movement commands and fire command
-5. Outputs: The projectile will either bounce off the wall/floor indicating a correct collision mesh,
+5. Outputs: The projectile will either delete upon hitting the wall/floor indicating a correct collision mesh,
 or it will pass through indicating a missing collision mesh
 6. Normal
 7. Blackbox
 8. Functional
 9. Unit Test
-10. Expected results: All projectiles bounce off of the walls and floors.
-11. Current Results: All projectiles were repelled as expected.
+10. Expected results: All projectiles delete upon hitting a surface.
+11. Current Results: All projectiles were deleted as expected.
